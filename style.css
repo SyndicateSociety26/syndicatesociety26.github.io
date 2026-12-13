@@ -20,3 +20,16 @@ ul.plain { padding-left:22px; }
 .contact { margin-top:36px; padding:18px 20px; border:1px solid var(--line); background:#fff; }
 footer { margin-top:48px; padding-top:18px; padding-bottom:32px; border-top:1px solid var(--line); font-family: Helvetica, Arial, sans-serif; font-size:13px; color:var(--muted); }
 footer a { color:var(--muted); }
+
+/* Blog */
+h3 { font-size:18px; margin:22px 0 6px; font-weight:bold; }
+article time, .meta { font-family: Helvetica, Arial, sans-serif; font-size:13px; color:var(--muted); }
+.post-list { list-style:none; padding:0; }
+.post-list li { padding:18px 0; border-bottom:1px solid var(--line); }
+.post-list h2 { margin:0 0 6px; }
+.post-list h2 a { text-decoration:none; }
+table { width:100%; border-collapse:collapse; margin:14px 0; font-size:16px; }
+th, td { text-align:left; vertical-align:top; padding:7px 10px; border-bottom:1px solid var(--line); }
+th { font-family: Helvetica, Arial, sans-serif; font-size:14px; }
+ol.questions li { margin-bottom:6px; }
+.note { padding:14px 18px; border-left:3px solid var(--line); background:#fff; }
